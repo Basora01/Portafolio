@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carlos Basora Ramos | Software Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Carlos Basora Ramos, a Software Engineer specializing in .NET, Python, and modern web development.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cursor Follower -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="#home" class="logo">CBR<span class="gold-dot">.</span></a>
+        
+        <nav class="navbar">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#contact" class="nav-link btn-contact">Contact Me</a>
+        </nav>
+
+        <div class="menu-btn">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu">
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="hero-subtitle reveal-text">Hello, I'm</span>
+            <h1 class="hero-title reveal-text" style="transition-delay: 0.1s;">Carlos Basora</h1>
+            <h2 class="hero-role reveal-text" style="transition-delay: 0.2s;">Software Engineer <span class="gold-text">&</span> Developer</h2>
+            <p class="hero-description reveal-text" style="transition-delay: 0.3s;">
+                Specializing in building exceptional digital experiences. Focused on .NET, Python, and creating intuitive, dynamic interfaces.
+            </p>
+            <div class="hero-buttons reveal-text" style="transition-delay: 0.4s;">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="CV_Carlos_Basora.pdf" class="btn secondary-btn" download><i class="fas fa-download"></i> Download CV</a>
+            </div>
+        </div>
+        
+        <div class="hero-visual">
+            <div class="glow-circle"></div>
+            <!-- Abstract geometric shapes or 3D element placeholder -->
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        
+        <a href="#about" class="scroll-down">
+            <span>Scroll</span>
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title" data-reveal="left">About <span class="gold-text">Me</span></h2>
+            
+            <div class="about-grid">
+                <div class="about-image" data-reveal="right">
+                    <div class="image-wrapper">
+                        <!-- Placeholder for user image, utilizing a generic gradient/shape if no image provided yet, or the extracted info implies one -->
+                        <div class="placeholder-profile">CB</div>
+                    </div>
+                </div>
+                
+                <div class="about-text" data-reveal="left">
+                    <h3>committed to excellence.</h3>
+                    <p>
+                        I am an experienced specialist committed to offering exceptional service. 
+                        Always looking to learn new skills, assume additional responsibilities, and grow professionally.
+                    </p>
+                    <p>
+                        I thrive in active environments and work efficiently under pressure, adhering to high standards 
+                        of quality and performance. My background spans from IT technical support to software engineering, 
+                        giving me a holistic view of technology.
+                    </p>
+                    
+                    <div class="info-list">
+                        <div class="info-item">
+                            <span class="label">Email:</span>
+                            <span class="value">carlosbasora01@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Phone:</span>
+                            <span class="value">849-650-6759</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Location:</span>
+                            <span class="value">Santo Domingo Norte, RD</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Languages:</span>
+                            <span class="value">Spanish (Native), English (B2)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title" data-reveal="bottom">Featured <span class="gold-text">Projects</span></h2>
+            
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card" data-reveal="bottom">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Dashboard</h3>
+                        <p class="project-desc">A comprehensive dashboard for managing online store inventory and sales analytics.</p>
+                        <div class="project-tech">
+                            <span>.NET Core</span>
+                            <span>SQL Server</span>
+                            <span>Bootstrap</span>
+                        </div>
+                        <a href="#" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" data-reveal="bottom" style="transition-delay: 0.2s;">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Data Analysis Tool</h3>
+                        <p class="project-desc">Python-based tool for processing and visualizing large datasets with real-time reporting.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>React</span>
+                        </div>
+                        <a href="#" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" data-reveal="bottom" style="transition-delay: 0.4s;">
+                    <div class="project-image">
+                        <div class="project-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Corporate Portfolio</h3>
+                        <p class="project-desc">A modern, responsive corporate website designed for high user engagement and SEO.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="#" class="btn-link">View Details <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills dark-bg">
+        <div class="container">
+            <h2 class="section-title" data-reveal="bottom">My <span class="gold-text">Skills</span></h2>
+            
+            <div class="skills-wrapper">
+                <div class="skills-column" data-reveal="left">
+                    <h3>Technical Skills</h3>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>C# / .NET</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Python</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>SQL / Database</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>HTML/CSS/JS</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress-bar"><div class="progress" style="width: 95%;"></div></div>
+                    </div>
+                </div>
+
+                <div class="skills-column" data-reveal="right">
+                    <h3>Professional Skills</h3>
+                    
+                    <div class="skill-tags">
+                        <span class="skill-tag">Problem Solving</span>
+                        <span class="skill-tag">Team Leadership</span>
+                        <span class="skill-tag">Communication</span>
+                        <span class="skill-tag">Project Management</span>
+                        <span class="skill-tag">Agile Methodologies</span>
+                        <span class="skill-tag">Community Management</span>
+                        <span class="skill-tag">Technical Support</span>
+                        <span class="skill-tag">Digital Marketing</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <h2 class="section-title" data-reveal="bottom">Work <span class="gold-text">Experience</span></h2>
+            
+            <div class="timeline">
+                <!-- Job 1 -->
+                <div class="timeline-item" data-reveal="left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Recent</div>
+                    <div class="timeline-content">
+                        <h3>Baramos Ingeniería Srl</h3>
+                        <h4>IT Technician & Community Manager</h4>
+                        <p>Managed technical support operations, administrative duties, and community engagement strategies.</p>
+                    </div>
+                </div>
+
+                <!-- Job 2 -->
+                <div class="timeline-item" data-reveal="right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Previous</div>
+                    <div class="timeline-content">
+                        <h3>Casa de Arte Dajabón</h3>
+                        <h4>IT Technician & Community Manager</h4>
+                        <p>Provided IT infrastructure support and managed digital presence and community outreach programs.</p>
+                    </div>
+                </div>
+
+                <!-- Job 3 -->
+                <div class="timeline-item" data-reveal="left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date">Previous</div>
+                    <div class="timeline-content">
+                        <h3>SeaWorld DCO</h3>
+                        <h4>Ambassador</h4>
+                        <p>Represented the brand and ensured high-quality customer experience and service delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="section education dark-bg">
+        <div class="container">
+            <h2 class="section-title centered" data-reveal="bottom">Education & <span class="gold-text">Certifications</span></h2>
+            
+            <div class="edu-grid">
+                <!-- Academic -->
+                <div class="edu-column" data-reveal="bottom">
+                    <h3><i class="fas fa-graduation-cap gold-text"></i> Education</h3>
+                    <div class="edu-card">
+                        <h4>Software Engineering</h4>
+                        <span class="institution">Universidad Apec</span>
+                    </div>
+                    <div class="edu-card">
+                        <h4>.NET Programming Technician</h4>
+                        <span class="institution">CENTU</span>
+                    </div>
+                    <div class="edu-card">
+                        <h4>Python for Programmers</h4>
+                        <span class="institution">MIT (2020)</span>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="edu-column" data-reveal="bottom" style="transition-delay: 0.2s;">
+                    <h3><i class="fas fa-certificate gold-text"></i> Certifications</h3>
+                    <div class="cert-list">
+                        <div class="cert-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Data Analyst</h4>
+                                <span>DataCamp (2025)</span>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>SQL Fundamentals</h4>
+                                <span>DataCamp (2025)</span>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Cyber 9/12 Strategy Challenge</h4>
+                                <span>EU CyberNet (2024)</span>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>AI Workshop</h4>
+                                <span>CENTU (2023)</span>
+                            </div>
+                        </div>
+                        <div class="cert-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Digital Marketing</h4>
+                                <span>Grow with Google</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title" data-reveal="bottom">Get In <span class="gold-text">Touch</span></h2>
+            <p class="contact-subtitle" data-reveal="bottom">Let's discuss your next project.</p>
+            
+            <div class="contact-wrapper">
+                <div class="contact-options" data-reveal="left">
+                    <a href="mailto:carlosbasora01@gmail.com" class="contact-card">
+                        <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                        <h4>Email Me</h4>
+                        <p>carlosbasora01@gmail.com</p>
+                    </a>
+                    
+                    <a href="https://wa.me/18496506759" target="_blank" class="contact-card">
+                        <div class="icon-box"><i class="fab fa-whatsapp"></i></div>
+                        <h4>WhatsApp</h4>
+                        <p>+1 (849) 650-6759</p>
+                    </a>
+
+                    <div class="contact-card">
+                        <div class="icon-box"><i class="fas fa-map-marker-alt"></i></div>
+                        <h4>Location</h4>
+                        <p>Santo Domingo Norte, RD</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" data-reveal="right">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">CBR<span class="gold-dot">.</span></div>
+                <p>&copy; 2026 Carlos Basora Ramos. All Rights Reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
